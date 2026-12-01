@@ -1,0 +1,5 @@
+[lod]
+levels = [
+    { keep = 0.50, max_error = 0.01 },
+    { keep = 0.25, max_error = 0.02 },
+]
